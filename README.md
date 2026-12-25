@@ -1,43 +1,59 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img alt="Elmar Jabbarov — Information Security MSc at UNEC, Teaching Assistant at Holberton School Azerbaijan" src="assets/banner-light.svg" width="100%">
-</picture>
+<img src="assets/banner.svg" width="100%" alt="Elmar Cabbarov, also written Elmar Jabbarov. Information security, MSc at UNEC, TA at Holberton School, founder of Cyber Club UNEC.">
 
-I'm an Information Security master's student at UNEC, specializing in the security of control-system software, and a Teaching Assistant at Holberton School Azerbaijan, where I completed the cybersecurity program. I founded Cyber Club UNEC, led it as president for two years, and now head its Digital Development and Cybersecurity department. I also build web platforms, including the club's own.
+The Azerbaijani letter C is pronounced like an English J, so `elmarcabbarov` and Elmar Jabbarov are the same person.
+
+I'm doing a master's in Information Security at UNEC, on the security of control-system software. I'm also a Teaching Assistant at Holberton School Azerbaijan, where I completed the cybersecurity program. I founded Cyber Club UNEC, was its president for two years, and now head its Digital Development and Cybersecurity department. I build web platforms too, including the club's own.
 
 [LinkedIn](https://www.linkedin.com/in/elmar-jabbarov/) · [elmarcabbarov@proton.me](mailto:elmarcabbarov@proton.me) · [Cyber Club UNEC](https://github.com/Cyber-Club-UNEC)
 
-## Experience and education
+## Things I've built
 
-| | |
-|---|---|
-| **Teaching Assistant** | Holberton School Azerbaijan |
-| **Founder, Cyber Club UNEC** | President for two years; now head of the Digital Development and Cybersecurity department |
-| **MSc, Information Security** | UNEC, 2026–2028. Specialization: security of control-system software |
-| **Cybersecurity program** | Holberton School Azerbaijan |
-| **BSc, Computer Science** | UNEC, 2022–2026 |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://cyberclubunec.tech"><img src="assets/ccu.webp" width="100%" alt="Home page of the Cyber Club UNEC website"></a>
+<h3><a href="https://cyberclubunec.tech">Cyber Club UNEC platform</a></h3>
+Website and member area for the UNEC cybersecurity club: learning tracks, a CTF hub, events and an admin CMS. Live in beta; the source is private.
+<br><br>
+Next.js, Supabase, Tiptap, Zod
+</td>
+<td width="50%" valign="top">
+<a href="https://qaraman.az"><img src="assets/qaraman.webp" width="100%" alt="Home page of the Qaraman website"></a>
+<h3><a href="https://qaraman.az">Qaraman</a></h3>
+Our Holberton capstone, built as a team. A public site with news, trainings and success stories, plus an admin panel for publishing content.
+<br><br>
+Next.js, next-intl, Fastify, Kysely
+</td>
+</tr>
+</table>
 
-## Projects
+### [Holberton AZ live wallpapers](https://github.com/elmarcabbarov/holberton-az-wallpapers)
 
-| Project | What it is | Stack |
-|---|---|---|
-| **[Qaraman](https://qaraman.az)** | Holberton capstone, live at qaraman.az. Public site with news, trainings and success stories, plus an admin panel for publishing content. Team project. | Next.js, next-intl, Fastify, Kysely |
-| **Cyber Club UNEC platform** | Website and member area for the UNEC cybersecurity club: learning tracks, CTF hub, events and an admin CMS. *Private, in development.* | Next.js, Supabase, Tiptap, Zod |
-| **[Holberton AZ live wallpapers](https://github.com/elmarcabbarov/holberton-az-wallpapers)** | 21 animated desktop wallpapers, 8 of them cybersecurity themed. Seamless 16-second loops rendered from canvas with Playwright and ffmpeg. | Canvas, JavaScript, Python |
+A set of 21 animated desktop wallpapers, 8 of them about cybersecurity. Each is a seamless 16-second loop rendered from canvas with Playwright and ffmpeg.
+
+<p>
+<a href="https://github.com/elmarcabbarov/holberton-az-wallpapers"><img src="assets/wallpaper-ctf.webp" width="32%" alt="Red wallpaper with a terminal running nmap and gobuster"></a>
+<a href="https://github.com/elmarcabbarov/holberton-az-wallpapers"><img src="assets/wallpaper-soc.webp" width="32%" alt="Dark blue wallpaper with a log of blocked attacks"></a>
+<a href="https://github.com/elmarcabbarov/holberton-az-wallpapers"><img src="assets/wallpaper-tiles.webp" width="32%" alt="Light wallpaper with tiles of locks, keys and fingerprints"></a>
+</p>
 
 ## Security coursework
 
 | Repository | Topics |
 |---|---|
-| [holbertonschool-cyber_security](https://github.com/elmarcabbarov/holbertonschool-cyber_security) | Linux and network security, web application security, Active Directory, Windows persistence, privilege escalation, vulnerability research, prompt injection |
-| [holbertonschool-reverse_engineering](https://github.com/elmarcabbarov/holbertonschool-reverse_engineering) | RE fundamentals, static and dynamic analysis, malware analysis |
-| [holbertonschool-mobile_Security](https://github.com/elmarcabbarov/holbertonschool-mobile_Security) | Static and dynamic analysis of mobile apps |
-| [holberton-sprint2-exam](https://github.com/elmarcabbarov/holberton-sprint2-exam) | SQL injection, command injection, SSRF, IDOR, file upload, log analysis, Active Directory |
-| [holberton-sprint3-project-and-task-explanation](https://github.com/elmarcabbarov/holberton-sprint3-project-and-task-explanation) | Write-ups: Linux and Windows privilege escalation |
-| [network](https://github.com/elmarcabbarov/holbertonschool-network) · [system_engineering-devops](https://github.com/elmarcabbarov/holbertonschool-system_engineering-devops) · [shell](https://github.com/elmarcabbarov/holbertonschool-shell) | Networking, Linux and shell fundamentals |
+| [Cybersecurity track](https://github.com/elmarcabbarov/holbertonschool-cyber_security) | Linux and network security, web application security, Active Directory, Windows persistence, privilege escalation, vulnerability research, prompt injection |
+| [Reverse engineering](https://github.com/elmarcabbarov/holbertonschool-reverse_engineering) | RE fundamentals, static and dynamic analysis, malware analysis |
+| [Mobile security](https://github.com/elmarcabbarov/holbertonschool-mobile_Security) | Static and dynamic analysis of mobile apps |
+| [Sprint 2 exam prep](https://github.com/elmarcabbarov/holberton-sprint2-exam) | SQL injection, command injection, SSRF, IDOR, file upload, log analysis, Active Directory |
+| [Sprint 3 write-ups](https://github.com/elmarcabbarov/holberton-sprint3-project-and-task-explanation) | Linux and Windows privilege escalation |
+| [Network](https://github.com/elmarcabbarov/holbertonschool-network), [DevOps](https://github.com/elmarcabbarov/holbertonschool-system_engineering-devops), [Shell](https://github.com/elmarcabbarov/holbertonschool-shell) | Networking, Linux and shell fundamentals |
+
+## Education
+
+**MSc, Information Security**, UNEC, 2026–2028<br>
+**BSc, Computer Science**, UNEC, 2022–2026<br>
+**Cybersecurity program**, Holberton School Azerbaijan
 
 ## Tools
 
-**Languages:** Python, Bash, TypeScript, JavaScript, SQL<br>
-**Web:** Next.js, React, Fastify, Supabase<br>
-**Environment:** Linux (Arch, Hyprland), Git, Docker
+Python, Bash, TypeScript, JavaScript and SQL. Next.js, React, Fastify and Supabase for the web. I work on Arch Linux with Hyprland, and use Git and Docker.
