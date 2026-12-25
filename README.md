@@ -1,6 +1,7 @@
-<img src="assets/banner.svg" width="100%" alt="Elmar Cabbarov, also written Elmar Jabbarov. Information security, MSc at UNEC, TA at Holberton School, founder of Cyber Club UNEC.">
-
-The Azerbaijani letter C is pronounced like an English J, so `elmarcabbarov` and Elmar Jabbarov are the same person.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
+  <img src="assets/banner.webp" width="100%" alt="Elmar Jabbarov. Information security. I build platforms people learn on. Beside the name, four projects take turns on screen: Holberton Quiz, the Cyber Club UNEC site, Holberton live wallpapers and Qaraman.">
+</picture>
 
 I'm doing a master's in Information Security at UNEC, on the security of control-system software. I'm also a Teaching Assistant at Holberton School Azerbaijan, where I completed the cybersecurity program. I founded Cyber Club UNEC, was its president for two years, and now head its Digital Development and Cybersecurity department. I build web platforms too, including the club's own.
 
