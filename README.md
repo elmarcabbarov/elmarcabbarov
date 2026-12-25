@@ -8,6 +8,14 @@ I'm doing a master's in Information Security at UNEC, on the security of control
 
 ## Things I've built
 
+<img src="assets/holberton-quiz.webp" width="100%" alt="A live Holberton Quiz session, with the projector on the left and a student's phone on the right">
+
+### Holberton Quiz
+
+The quiz platform I built for Holberton School Azerbaijan. A mentor puts a question with real code on the projector and students answer from their phones after scanning a QR code or typing a PIN. Once the answer is revealed, the room sees how everyone voted. The same questions can be set as weekly homework or as a timed exam, and the session report shows which ones the class should go over again.
+
+It has twelve question types, from multiple choice to finding the buggy line and submitting a CTF flag. In production since December 2026; the source is private.
+
 <table>
 <tr>
 <td width="50%" valign="top">
