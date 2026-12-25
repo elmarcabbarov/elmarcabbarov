@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-  <img src="assets/banner.webp" width="100%" alt="Elmar Jabbarov. Information security. I build platforms people learn on. Beside the name, four projects take turns on screen: Holberton Quiz, the Cyber Club UNEC site, Holberton live wallpapers and Qaraman.">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/observe-analyze-act-still.webp">
+  <img src="assets/observe-analyze-act.webp" width="100%" alt="Elmar Jabbarov. Observe. Analyze. Act. Information security at Holberton and Cyber Club UNEC. A field of short lines drifts, turns toward the one line that does not fit, then moves in one direction.">
 </picture>
 </p>
 
